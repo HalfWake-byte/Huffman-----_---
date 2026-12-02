@@ -1,0 +1,7 @@
+* text=auto eol=lf
+student_data/** -text
+*.bin binary
+*.png binary
+*.docx binary
+*.pptx binary
+*.pdf binary

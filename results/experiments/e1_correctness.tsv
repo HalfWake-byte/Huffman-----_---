@@ -1,0 +1,17 @@
+file	input_bytes	distinct_symbols	payload_bits	bits_eq_merge_sum	prefix_free	kraft_sum	roundtrip_all_decoders
+demo_input.txt	8	3	11	true	true	1	true
+medium_1MiB_skewed.bin	1048576	16	2629640	true	true	1	true
+medium_1MiB_uniform.bin	1048576	256	8388608	true	true	1	true
+medium_1MiB_logs.txt	1048576	53	5416728	true	true	1	true
+large_5MiB_skewed.bin	5242880	16	13153194	true	true	1	true
+large_5MiB_uniform.bin	5242880	256	41943040	true	true	1	true
+large_5MiB_logs.txt	5242880	53	27087672	true	true	1	true
+edge:empty	0	0	0	true	true	0	true
+edge:one_byte	1	1	1	true	true	1/2	true
+edge:single_symbol_repeat	100000	1	100000	true	true	1/2	true
+edge:two_symbols	2001	2	2001	true	true	1	true
+edge:all_256_once	256	256	2048	true	true	1	true
+edge:all_256_repeat	12800	256	102400	true	true	1	true
+edge:binary_special	2700	5	6000	true	true	1	true
+edge:odd_length	13	9	40	true	true	1	true
+edge:fibonacci	17710	20	46344	true	true	1	true

@@ -1,0 +1,2 @@
+file	input_bytes	distinct_symbols	payload_bits	payload_bytes	roundtrip_ok
+large_5MiB_skewed.bin	5242880	16	13153194	1644150	true

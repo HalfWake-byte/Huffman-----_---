@@ -1,0 +1,5 @@
+file	distinct_symbols	A_freq_table_256x4B	B_len_table_256x1B	C_sparse_pairs_2kB_used
+demo_input.txt	3	1049	281	31
+medium_1MiB_skewed.bin	16	1049	281	57
+medium_1MiB_logs.txt	53	1049	281	131
+medium_1MiB_uniform.bin	256	1049	281	537

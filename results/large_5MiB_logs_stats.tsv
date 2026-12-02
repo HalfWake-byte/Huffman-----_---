@@ -1,0 +1,2 @@
+file	input_bytes	distinct_symbols	payload_bits	payload_bytes	roundtrip_ok
+large_5MiB_logs.txt	5242880	53	27087672	3385959	true

@@ -1,0 +1,7 @@
+file	input_bytes	encode_peak_bytes	decode_peak_bytes	encode_peak_per_input_byte	decode_peak_per_input_byte
+medium_1MiB_skewed.bin	1048576	11091930	3761383	10.5781	3.58713
+medium_1MiB_uniform.bin	1048576	16903801	7601904	16.1207	7.24974
+medium_1MiB_logs.txt	1048576	13887978	6897957	13.2446	6.5784
+large_5MiB_skewed.bin	5242880	57114619	15259024	10.8937	2.91043
+large_5MiB_uniform.bin	5242880	85957369	24682746	16.3951	4.70786
+large_5MiB_logs.txt	5242880	71058056	21068513	13.5532	4.0185
